@@ -1,0 +1,39 @@
+* {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gap: 10px;
+    --col-n: 2;
+}
+
+main {
+    width: 100%;
+    max-width: 800px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--gap);
+}
+
+.col {
+    width: calc(100% / var(--col-n) - ((var(--col-n) - 1) * var(--gap)) / var(--col-n));
+
+    text-align: center;
+    color: white;
+    background-color: lightblue;
+    padding: 20px 10px;
+    border-radius: 20px;
+}
+
